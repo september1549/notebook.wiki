@@ -1,1 +1,1 @@
-``select count(*), printf('%s:%02d:00', strftime('%Y-%m-%d %H', time), strftime('%M', time)/30*30) from keylog group by strftime('%Y-%mb-%d %H:00:00', time), strftime('%M', time)/30;``
+`select count(*), printf('%s:%02d:00', strftime('%Y-%m-%d %H', time), strftime('%M', time)/30*30) from keylog group by strftime('%Y-%mb-%d %H:00:00', time), strftime('%M', time)/30;`
