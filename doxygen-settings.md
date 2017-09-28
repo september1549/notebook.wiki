@@ -1,7 +1,5 @@
-`
-EXTRACT_ALL          = YES
-
-CLASS_DIAGRAMS      = YES
+`EXTRACT_ALL          = YES`
+`CLASS_DIAGRAMS      = YES`
 
 HIDE_UNDOC_RELATIONS = NO
 
